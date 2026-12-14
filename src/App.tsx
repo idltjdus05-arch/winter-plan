@@ -9,7 +9,7 @@ const cafes: Place[] = [
 ]
 const restaurants: Record<'inside'|'outside', Place[]> = {
  inside:[{name:'SAM SAM SAM',note:'양식',url:'https://naver.me/5qLVNvup',emoji:'🍝'},{name:'촙촙 롯데월드몰점',note:'동남아 음식 · 지하 1층',url:'https://naver.me/x0amyOpH',emoji:'🍜'},{name:'오레노라멘 잠실롯데월드몰점',note:'일식 · 5층',url:'https://naver.me/FC43lsTB',emoji:'🍜'}],
- outside:[{name:'TOSCANO',note:'양식',url:'https://naver.me/Fkaiab5e',emoji:'🍝'},{name:'alley_nine',note:'퓨전 양식',url:'https://naver.me/F7FJZAwM',emoji:'🍽️'},{name:'도쿄산책 석촌호수점',note:'일식',url:'https://naver.me/5GcCQaAV',emoji:'🍱'},{name:'윤슬 (Yoon seul)',note:'상세 정보는 추후 추가',emoji:'🍴'}]
+ outside:[{name:'TOSCANO',note:'양식',url:'https://naver.me/Fkaiab5e',emoji:'🍝'},{name:'alley_nine',note:'퓨전 양식',url:'https://naver.me/F7FJZAwM',emoji:'🍽️'},{name:'도쿄산책 석촌호수점',note:'일식',url:'https://naver.me/5GcCQaAV',emoji:'🍱'},{name:'윤슬 (Yoon seul)',note:'요리주점(다양한 음식)',url: 'https://naver.me/5311RYrZ', emoji:'🍴'}]
 }
 const other='기타'
 const initial={step:0,cafe:'',cafeOther:'',walk:'',area:'' as ''|'inside'|'outside',dinner:'',dinnerOther:''}
